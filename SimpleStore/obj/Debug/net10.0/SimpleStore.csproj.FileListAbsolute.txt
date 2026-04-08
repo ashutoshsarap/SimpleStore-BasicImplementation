@@ -223,3 +223,4 @@ C:\Users\Coditas-Admin\source\C#PracticePrograms\SimpleStore\SimpleStore\obj\Deb
 C:\Users\Coditas-Admin\source\C#PracticePrograms\SimpleStore\SimpleStore\obj\Debug\net10.0\SimpleStore.pdb
 C:\Users\Coditas-Admin\source\C#PracticePrograms\SimpleStore\SimpleStore\obj\Debug\net10.0\SimpleStore.genruntimeconfig.cache
 C:\Users\Coditas-Admin\source\C#PracticePrograms\SimpleStore\SimpleStore\obj\Debug\net10.0\ref\SimpleStore.dll
+C:\Users\Coditas-Admin\source\C#PracticePrograms\SimpleStore\SimpleStore\obj\Debug\net10.0\SimpleStore.sourcelink.json

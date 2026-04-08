@@ -1,5 +1,7 @@
+using Microsoft.AspNetCore.Builder;
 using Microsoft.EntityFrameworkCore;
 using SimpleStore.Data;
+using SimpleStore.Middlewares;
 using SimpleStore.Repository;
 using SimpleStore.Service;
 
@@ -18,6 +20,8 @@ builder.Services.AddScoped<IProductService, ProductService>();
 
 var app = builder.Build();
 
+app.UseMiddleware<BasicLoggingCustomMiddleware>();
+
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
 {
@@ -30,6 +34,7 @@ app.UseHttpsRedirection();
 app.UseRouting();
 
 app.UseAuthorization();
+
 
 app.MapStaticAssets();
 
