@@ -3,40 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\middlewares\\basicloggingcustommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\middlewares\\basicloggingcustommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\models\\productentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\models\\productentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\views\\product\\updateproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\views\\product\\updateproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\views\\product\\addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\views\\product\\addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -45,6 +21,30 @@
     {
       "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\repository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\simplestore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\simplestore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|c:\\users\\coditas-admin\\source\\c#practiceprograms\\simplestore\\simplestore\\middlewares\\basicloggingcustommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4863E42-0EAB-5282-F637-A3269894F789}|SimpleStore\\SimpleStore.csproj|solutionrelative:simplestore\\middlewares\\basicloggingcustommiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,141 +54,148 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "BasicLoggingCustomMiddleware.cs",
-              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Middlewares\\BasicLoggingCustomMiddleware.cs",
-              "RelativeDocumentMoniker": "SimpleStore\\Middlewares\\BasicLoggingCustomMiddleware.cs",
-              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Middlewares\\BasicLoggingCustomMiddleware.cs*",
-              "RelativeToolTip": "SimpleStore\\Middlewares\\BasicLoggingCustomMiddleware.cs*",
-              "ViewState": "AgIAAAUAAACAAAAAAAARwAcAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T19:48:50.354Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ProductDTO.cs",
-              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Models\\ProductDTO.cs",
-              "RelativeDocumentMoniker": "SimpleStore\\Models\\ProductDTO.cs",
-              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Models\\ProductDTO.cs",
-              "RelativeToolTip": "SimpleStore\\Models\\ProductDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T05:14:13.276Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Controllers\\ProductController.cs",
-              "RelativeDocumentMoniker": "SimpleStore\\Controllers\\ProductController.cs",
-              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Controllers\\ProductController.cs",
-              "RelativeToolTip": "SimpleStore\\Controllers\\ProductController.cs",
-              "ViewState": "AgIAACoAAABAy8zMzMwqwDQAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-07T21:26:18.781Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "UpdateProduct.cshtml",
-              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Views\\Product\\UpdateProduct.cshtml",
-              "RelativeDocumentMoniker": "SimpleStore\\Views\\Product\\UpdateProduct.cshtml",
-              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Views\\Product\\UpdateProduct.cshtml",
-              "RelativeToolTip": "SimpleStore\\Views\\Product\\UpdateProduct.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABNAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-08T05:29:27.315Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Program.cs",
-              "RelativeDocumentMoniker": "SimpleStore\\Program.cs",
-              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Program.cs",
-              "RelativeToolTip": "SimpleStore\\Program.cs",
-              "ViewState": "AgIAAAgAAADg7u7u7m4gwBcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T05:52:27.118Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ProductEntity.cs",
-              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Models\\ProductEntity.cs",
-              "RelativeDocumentMoniker": "SimpleStore\\Models\\ProductEntity.cs",
-              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Models\\ProductEntity.cs",
-              "RelativeToolTip": "SimpleStore\\Models\\ProductEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T11:43:26.506Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ProductRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Repository\\ProductRepository.cs",
-              "RelativeDocumentMoniker": "SimpleStore\\Repository\\ProductRepository.cs",
-              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Repository\\ProductRepository.cs",
-              "RelativeToolTip": "SimpleStore\\Repository\\ProductRepository.cs",
-              "ViewState": "AgIAABEAAACAzMzMzMwiwCQAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T11:43:59.842Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "SimpleStore\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "SimpleStore\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-08T05:52:10.753Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "AddProduct.cshtml",
-              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Views\\Product\\AddProduct.cshtml",
-              "RelativeDocumentMoniker": "SimpleStore\\Views\\Product\\AddProduct.cshtml",
-              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Views\\Product\\AddProduct.cshtml",
-              "RelativeToolTip": "SimpleStore\\Views\\Product\\AddProduct.cshtml",
-              "ViewState": "AgIAABUAAABA3t3d3Z0swCQAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-08T05:12:24Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Views\\Product\\Index.cshtml",
               "RelativeDocumentMoniker": "SimpleStore\\Views\\Product\\Index.cshtml",
               "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Views\\Product\\Index.cshtml",
               "RelativeToolTip": "SimpleStore\\Views\\Product\\Index.cshtml",
-              "ViewState": "AgIAABcAAAAAvLu7u7sfwCsAAABUAAAAAAAAAA==",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAIwCkAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-08T04:55:41.13Z"
+              "WhenOpened": "2026-04-16T17:22:04.715Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SimpleStore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SimpleStore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T17:21:44.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Repository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "SimpleStore\\Repository\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Repository\\ProductRepository.cs",
+              "RelativeToolTip": "SimpleStore\\Repository\\ProductRepository.cs",
+              "ViewState": "AgIAABcAAACQu7u7u1swwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T17:10:05.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Repository\\IRepository.cs",
+              "RelativeDocumentMoniker": "SimpleStore\\Repository\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Repository\\IRepository.cs",
+              "RelativeToolTip": "SimpleStore\\Repository\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T17:03:07.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SimpleStore",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\SimpleStore.csproj",
+              "RelativeDocumentMoniker": "SimpleStore\\SimpleStore.csproj",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\SimpleStore.csproj",
+              "RelativeToolTip": "SimpleStore\\SimpleStore.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-16T16:41:03.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\appsettings.json",
+              "RelativeDocumentMoniker": "SimpleStore\\appsettings.json",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\appsettings.json",
+              "RelativeToolTip": "SimpleStore\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-16T10:35:55.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "ProductService.cs",
               "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Service\\ProductService.cs",
               "RelativeDocumentMoniker": "SimpleStore\\Service\\ProductService.cs",
               "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Service\\ProductService.cs",
               "RelativeToolTip": "SimpleStore\\Service\\ProductService.cs",
-              "ViewState": "AgIAABQAAAAAnJmZmZkLwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T05:28:04.8Z"
+              "WhenOpened": "2026-04-16T10:20:27.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Program.cs",
+              "RelativeDocumentMoniker": "SimpleStore\\Program.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Program.cs",
+              "RelativeToolTip": "SimpleStore\\Program.cs",
+              "ViewState": "AgIAAAEAAABAd3d3d3ctwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T06:32:18.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BasicLoggingCustomMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Middlewares\\BasicLoggingCustomMiddleware.cs",
+              "RelativeDocumentMoniker": "SimpleStore\\Middlewares\\BasicLoggingCustomMiddleware.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Middlewares\\BasicLoggingCustomMiddleware.cs",
+              "RelativeToolTip": "SimpleStore\\Middlewares\\BasicLoggingCustomMiddleware.cs",
+              "ViewState": "AgIAAAQAAACAIiIiIiISwCEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T06:24:29.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SimpleStore\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "SimpleStore\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAUAAAAgZmZmZmY0wAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T10:52:27.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "SimpleStore\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\C#PracticePrograms\\SimpleStore\\SimpleStore\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "SimpleStore\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAADMAAAAAc3d3d3cjwBUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T07:01:42.604Z",
+              "EditorCaption": ""
             }
           ]
         }

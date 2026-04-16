@@ -1,9 +1,11 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using SimpleStore.Models;
 using SimpleStore.Service;
 
 namespace SimpleStore.Controllers
 {
+    //[Authorize]
     public class ProductController : Controller
     {
 
@@ -34,6 +36,8 @@ namespace SimpleStore.Controllers
             }
         }
 
+        //Attribute routing
+        //[Route("wow/hehe")]
         public IActionResult AddProduct()
         {
             return View();

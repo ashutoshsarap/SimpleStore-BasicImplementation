@@ -4,20 +4,31 @@ using SimpleStore.Data;
 using SimpleStore.Middlewares;
 using SimpleStore.Repository;
 using SimpleStore.Service;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.UI.Services;
+using SimpleStore.Dummies;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
+//What why when
 builder.Services.AddDbContext<ApplicationDbContext>(optionsAction =>
 {
     optionsAction.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
 });
 
+
 builder.Services.AddScoped<IRepository, ProductRepository>();
 builder.Services.AddScoped<IProductService, ProductService>();
+builder.Services.AddIdentity<IdentityUser, IdentityRole>(options => options.SignIn.RequireConfirmedAccount=true)
+    .AddEntityFrameworkStores<ApplicationDbContext>()
+    .AddDefaultTokenProviders();
 
+builder.Services.AddRazorPages();
+builder.Services.AddScoped<IEmailSender, EmailSender>();
 var app = builder.Build();
 
 app.UseMiddleware<BasicLoggingCustomMiddleware>();
@@ -33,9 +44,10 @@ if (!app.Environment.IsDevelopment())
 app.UseHttpsRedirection();
 app.UseRouting();
 
+app.UseAuthentication();
 app.UseAuthorization();
 
-
+app.MapRazorPages();
 app.MapStaticAssets();
 
 app.MapControllerRoute(

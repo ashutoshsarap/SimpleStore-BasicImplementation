@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.AspNetCore.Identity.UI.UIFrameworkAttribute("Bootstrap5")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("SimpleStore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b3dbf6c6ba2da75219ea50a8fe8a02588cf8d6b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd62f34048a237a4c470e3bb413e2f7fd2f2f4a0")]
 [assembly: System.Reflection.AssemblyProductAttribute("SimpleStore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SimpleStore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
